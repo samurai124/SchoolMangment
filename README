@@ -1,0 +1,4 @@
+Application Météo
+Petite application web qui affiche la météo d’une ville en temps réel avec HTML, CSS et JavaScript.
+Les données proviennent de l’API OpenWeatherMap.
+
