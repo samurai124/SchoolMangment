@@ -12,19 +12,32 @@ body {
     color: white;
     text-align: center;
 }
-
+.barSearch{
+   margin-top: 35px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
 #cityInput {
     width: 60%;
-    margin-top: 30px;
-    padding: 15px;
+    height: 3rem;
     border: none;
-    border-radius: 30px;
+    border-bottom-left-radius: 30px;
+    border-top-left-radius: 30px;
     text-align: center;
     font-size: 18px;
     outline: none;
     background: rgba(255,255,255,0.6);
 }
-
+#rechercher{
+    border: none;
+    border-top-right-radius:30px;
+    border-bottom-right-radius: 30px;
+    cursor: pointer;
+    font-size: 20px;
+    width: 150px;
+    height: 50px;
+}
 .weather-info {
     margin-top: 40px;
 }

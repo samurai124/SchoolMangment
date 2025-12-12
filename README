@@ -2,3 +2,18 @@ Application Météo
 Petite application web qui affiche la météo d’une ville en temps réel avec HTML, CSS et JavaScript.
 Les données proviennent de l’API OpenWeatherMap.
 
+Utilisation:
+
+Entrez le nom d’une ville.
+
+La météo s’affiche.
+
+Fichiers
+
+index.html
+
+style.css
+
+script.js
+
+images/
