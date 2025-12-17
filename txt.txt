@@ -1,0 +1,2 @@
+Over the last two days, I learned Tailwind CSS 
+and continued learning everything about DOM manipulation.
